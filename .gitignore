@@ -1,0 +1,16 @@
+# .NET build output
+bin/
+obj/
+out/
+TestResults/
+*.user
+*.suo
+.vs/
+
+# NuGet
+*.nupkg
+packages/
+
+# OS
+.DS_Store
+Thumbs.db
